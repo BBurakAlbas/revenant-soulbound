@@ -9,6 +9,8 @@ Every death feeds permanent progression.
 > Final project for a Game Programming course. In-game text is Turkish.
 > The full design document (Turkish) is in [`TASARIM.md`](TASARIM.md).
 
+**Combat design** · [Why aim at the wall?](docs/ricochet.md) A look at shield angles, ricochets and the 180 ms perfect catch.
+
 ## Features
 
 - **Ricochet combat.** The axe is thrown with `Rigidbody.AddForce` and bounces off walls via a `PhysicsMaterial`.
